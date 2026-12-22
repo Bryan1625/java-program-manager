@@ -13,4 +13,6 @@ public class NegocioException extends RuntimeException{
     public static NegocioException conflicto(String m){ return new NegocioException(409, m);}
     public static NegocioException prohibido(String m){ return new NegocioException(403, m);}
     public static NegocioException invalido(String m){ return new NegocioException(400, m);}
+    public static NegocioException noAutenticado(String m) { return new NegocioException(401, m);}
+    public static NegocioException tantasSolicitudes(String m) { return new NegocioException(429, m);}
 }
