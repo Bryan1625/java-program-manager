@@ -1,0 +1,3 @@
+INSERT INTO usuario (id, nombre_completo, correo, identificacion, password_hash, rol, activo) VALUES
+('00000000-0000-0000-0000-000000000001', 'Profesor Uno', 'profesor1@javalab.edu', '1000000001', '$2a$10$nSmlhLbU8QM.IuPl0Jzrwel21M6WUos3BSLdtqqn1Rwb5T14HHOMe', 'PROFESOR', TRUE),
+('00000000-0000-0000-0000-000000000002', 'Profesora Dos', 'profesor2@javalab.edu', '1000000002', '$2a$10$nSmlhLbU8QM.IuPl0Jzrwel21M6WUos3BSLdtqqn1Rwb5T14HHOMe', 'PROFESOR', TRUE);
