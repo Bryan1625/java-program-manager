@@ -1,6 +1,5 @@
 package io.github.bryan1625.usuarios.mapper;
 
-import org.mapstruct.Mapper;
 
 import io.github.bryan1625.usuarios.dto.UsuarioResponse;
 import io.github.bryan1625.usuarios.entity.Usuario;
